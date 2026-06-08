@@ -1,5 +1,9 @@
 # tactasai-python
 
+[![Release](https://img.shields.io/github/v/release/TactasAI/tactasai-python?include_prereleases&sort=semver)](https://github.com/TactasAI/tactasai-python/releases)
+[![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg)](pyproject.toml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 The official Python library for the TactasAI API.
 
 ## Links
@@ -10,8 +14,10 @@ The official Python library for the TactasAI API.
 ## Installation
 
 ```sh
-pip install tactasai
+pip install "tactasai @ git+https://github.com/TactasAI/tactasai-python@v0.1.0"
 ```
+
+Release wheels and source archives are also attached to GitHub Releases. PyPI publishing can be enabled once the TactasAI package owner token is configured.
 
 ## Quick Start
 

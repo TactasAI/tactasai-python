@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: TactasAI Documentation
+    url: https://docs.tactasai.com/
+    about: Read the API and platform documentation.
+  - name: TactasAI Website
+    url: https://tactasai.com/
+    about: Learn more about TactasAI.
